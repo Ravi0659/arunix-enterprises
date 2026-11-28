@@ -1,0 +1,58 @@
+[
+  {
+    "name": "Arduino-compatible UNO R3",
+    "category": "Boards",
+    "price": 399,
+    "description": "ATmega328P development board for electronics and coding projects.",
+    "image": "products/1.webp"
+  },
+  {
+    "name": "Ultrasonic Sensor HC-SR04",
+    "category": "Sensors",
+    "price": 89,
+    "description": "Distance-measuring module for obstacle detection and automation.",
+    "image": "products/2.webp"
+  },
+  {
+    "name": "IR Obstacle Sensor",
+    "category": "Sensors",
+    "price": 69,
+    "description": "Adjustable infrared module for detecting nearby objects.",
+    "image": "products/3.webp"
+  },
+  {
+    "name": "BO Motor with Wheel",
+    "category": "Motors & Wheels",
+    "price": 119,
+    "description": "Single geared DC motor with matching wheel for robot builds.",
+    "image": "products/4.webp"
+  },
+  {
+    "name": "L298N Motor Driver",
+    "category": "Motors & Wheels",
+    "price": 149,
+    "description": "Dual H-bridge module for controlling two DC motors.",
+    "image": "products/5.webp"
+  },
+  {
+    "name": "Jumper Wire Set",
+    "category": "Accessories",
+    "price": 99,
+    "description": "Assorted jumper cables for breadboard prototyping.",
+    "image": "products/6.webp"
+  },
+  {
+    "name": "Solderless Breadboard",
+    "category": "Accessories",
+    "price": 109,
+    "description": "Reusable breadboard for building test circuits.",
+    "image": "products/7.webp"
+  },
+  {
+    "name": "Robotics Car Kit",
+    "category": "Kits",
+    "price": 699,
+    "description": "Chassis, motors, wheels and motor driver for a group build.",
+    "image": "products/8.webp"
+  }
+]

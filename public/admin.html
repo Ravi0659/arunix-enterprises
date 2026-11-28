@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Catalogue admin | Arunix Enterprises</title>
+<link rel="stylesheet" href="/style.css"><script src="/admin.js" defer></script>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="/">Arunix Enterprises</a><a href="/#shop">View store</a></div></header>
+<main class="wrap section" style="max-width:720px">
+<h1>Product catalogue</h1>
+<p id="status" role="status">Checking admin access…</p>
+<form id="login" hidden>
+<label>Admin password<input name="password" type="password" autocomplete="current-password" required></label>
+<button type="submit">Sign in</button>
+</form>
+<section id="editor" hidden>
+<label>Choose a product<select id="products"></select></label>
+<form id="product">
+<label>Product name<input name="name" maxlength="100" required></label>
+<label>Category<input name="category" maxlength="60" required></label>
+<label>Price in rupees<input name="price" type="number" min="1" max="10000000" step="1" required></label>
+<label>Description<textarea name="description" maxlength="350"></textarea></label>
+<label>Product image<input name="photo" type="file" accept="image/jpeg,image/png,image/webp"></label>
+<img id="photo" width="144" height="108" alt="Product image preview" style="object-fit:contain" hidden>
+<p><button type="submit">Save to storefront</button> <button id="logout" type="button">Sign out</button></p>
+</form>
+</section>
+</main>
+</body>
+</html>
